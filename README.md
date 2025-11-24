@@ -4,7 +4,9 @@
 
 ```bash
 docker-compose up -d
-./gradlew bootRun
+PORT=8080 ./gradlew bootRun
+PORT=8081 ./gradlew bootRun
+PORT=8082 ./gradlew bootRun
 ```
 
 ## Send messages
